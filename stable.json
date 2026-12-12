@@ -1,8 +1,8 @@
 {
   "channel": "stable",
-  "supervisor": "2026.06.2",
+  "supervisor": "2026.12.2-r2",
   "homeassistant": {
-    "default": "2026.7.2",
+    "default": "2026.12.2",
     "qemux86": "2025.11.3",
     "qemux86-64": "2026.7.2",
     "qemuarm": "2025.11.3",
@@ -59,13 +59,13 @@
     "3": "3.13"
   },
   "ota": "https://github.com/root-expert/ha-operating-system/releases/download/{version}/{os_name}_{board}-{version}.raucb",
-  "cli": "2026.06.0",
-  "dns": "2026.02.0",
-  "audio": "2026.02.0",
-  "multicast": "2026.02.0",
-  "observer": "2026.02.0",
+  "cli": "2025.08.0",
+  "dns": "2025.08.0",
+  "audio": "2025.08.0",
+  "multicast": "2025.08.0",
+  "observer": "2025.02.0",
   "images": {
-    "core": "ghcr.io/home-assistant/{machine}-homeassistant",
+    "core": "ghcr.io/adyoull/ha-armv7",
     "supervisor": "ghcr.io/root-expert/{arch}-hassio-supervisor",
     "cli": "ghcr.io/home-assistant/{arch}-hassio-cli",
     "audio": "ghcr.io/home-assistant/{arch}-hassio-audio",
