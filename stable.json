@@ -42,7 +42,7 @@
     "generic-x86-64": "18.1",
     "generic-aarch64": "18.1",
     "khadas-vim3": "18.1",
-    "ihost": "18.1.rc1"
+    "ihost": "18.2.beta9"
   },
   "hassos-upgrade": {
     "15": "15.2",
