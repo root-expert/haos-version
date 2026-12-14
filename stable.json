@@ -42,7 +42,7 @@
     "generic-x86-64": "18.1",
     "generic-aarch64": "18.1",
     "khadas-vim3": "18.1",
-    "ihost": "18.1"
+    "ihost": "18.1.rc1"
   },
   "hassos-upgrade": {
     "15": "15.2",
@@ -59,7 +59,7 @@
     "4": "4.20",
     "3": "3.13"
   },
-  "ota": "https://github.com/root-expert/ha-operating-system/releases/download/{version}/{os_name}_{board}-{version}.raucb",
+  "ota": "https://github.com/root-expert/operating-system/releases/download/{version}/{os_name}_{board}-{version}.raucb",
   "cli": "2025.08.0",
   "dns": "2025.08.0",
   "audio": "2025.08.0",
