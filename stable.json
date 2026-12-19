@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "supervisor": "2026.12.2-r3",
+  "supervisor": "2026.12.3.beta1",
   "homeassistant": {
     "default": "2026.12.2",
     "ihost": "2026.12.2",
